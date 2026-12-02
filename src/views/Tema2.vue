@@ -33,8 +33,8 @@
     .titulo-sexto.color-acento-contenido.mb-4.z-2
       h5 Figura 2.
       span Etapas de resolución de problemas y escalamiento 
-    img.mb-4.d-sm-none(data-aos="fade-up", src="@/assets/curso/tema2/3-mob.png", alt="La figura representa el ciclo de atención al cliente apoyado por inteligencia artificial, desde la recepción de una solicitud hasta su cierre y seguimiento. Muestra cómo la IA interviene en diferentes momentos para organizar y analizar las interacciones, proporcionar respuestas, identificar situaciones que requieren atención especializada y facilitar la participación de asesores humanos. El proceso se presenta de manera continua, destacando la integración entre tecnología y atención humana para mejorar la gestión y experiencia del cliente. ")
-    img.mb-4.d-none.d-sm-block.z-2(data-aos="fade-up", src="@/assets/curso/tema2/3.png", alt="La figura representa el ciclo de atención al cliente apoyado por inteligencia artificial, desde la recepción de una solicitud hasta su cierre y seguimiento. Muestra cómo la IA interviene en diferentes momentos para organizar y analizar las interacciones, proporcionar respuestas, identificar situaciones que requieren atención especializada y facilitar la participación de asesores humanos. El proceso se presenta de manera continua, destacando la integración entre tecnología y atención humana para mejorar la gestión y experiencia del cliente. ")
+    img.mb-4.d-sm-none(data-aos="fade-up", src="@/assets/curso/tema2/3-mob.svg", alt="La figura representa el ciclo de atención al cliente apoyado por inteligencia artificial, desde la recepción de una solicitud hasta su cierre y seguimiento. Muestra cómo la IA interviene en diferentes momentos para organizar y analizar las interacciones, proporcionar respuestas, identificar situaciones que requieren atención especializada y facilitar la participación de asesores humanos. El proceso se presenta de manera continua, destacando la integración entre tecnología y atención humana para mejorar la gestión y experiencia del cliente. ")
+    img.mb-4.d-none.d-sm-block.z-2(data-aos="fade-up", src="@/assets/curso/tema2/3.svg", alt="La figura representa el ciclo de atención al cliente apoyado por inteligencia artificial, desde la recepción de una solicitud hasta su cierre y seguimiento. Muestra cómo la IA interviene en diferentes momentos para organizar y analizar las interacciones, proporcionar respuestas, identificar situaciones que requieren atención especializada y facilitar la participación de asesores humanos. El proceso se presenta de manera continua, destacando la integración entre tecnología y atención humana para mejorar la gestión y experiencia del cliente. ")
 
     .row.justify-content-center.align-items-center.mb-4.mb-lg-5.z-2
       .col-lg-8
@@ -57,7 +57,7 @@
             .col
               .row.justify-content-between.align-items-center
                 .col.mb-3.mb-sm-0
-                  h4.mb-1 Cómo la automatización con RPA e Inteligencia Artificial transforma la gestión de PQRS.
+                  h4.mb-1 Cómo la automatización con ARP (Automatización Robótica de Procesos) e Inteligencia Artificial transforma la gestión de PQRS.
                   p.mb-0 La siguiente lectura explica cómo la inteligencia artificial y la automatización optimizan la recepción, clasificación, gestión y seguimiento de peticiones, quejas, reclamos y solicitudes, fortaleciendo la eficiencia del servicio y la experiencia del usuario. 
                 .col-sm-auto
                   a.boton.color-acento-botones(href="https://www.imadatech.com/blog/rpa-ia-pqrs-secretaria-movilidad-cali/" target="_blank")
@@ -113,9 +113,9 @@
         figure
           img.mb-4.mb-lg-0(src="@/assets/curso/tema2/7.png", alt="" data-aos="zoom-in-down")
       .col-lg-8
-        p Una entidad financiera que implementa #[em chatbot] para consultas de saldo debe asegurar cifrado de datos y verificación humana en recomendaciones sensibles, como inversiones o créditos. Esto evita decisiones sesgadas por edad, género o perfil socioeconómico. Organizaciones tecnológicas como IBM han desarrollado soluciones de análisis responsable de datos que incluyen monitoreo de sesgos y gobernanza algorítmica. 
-        .bg-contenido-a10.rounded-4.p-4.py-3.mb-3
-          p.mb-0 En este contexto, organismos internacionales como la UNESCO y la Organización para la Cooperación y el Desarrollo Económicos han establecido lineamientos orientados a promover una IA centrada en el ser humano, basada en la equidad, la aplicabilidad y la rendición de cuentas. Estos referentes sirven de base para estructurar buenas prácticas que minimicen riesgos legales y reputacionales en entornos empresariales. 
+        p.mb-md-3 Una entidad financiera que implementa #[em chatbot] para consultas de saldo debe asegurar cifrado de datos y verificación humana en recomendaciones sensibles, como inversiones o créditos. Esto evita decisiones sesgadas por edad, género o perfil socioeconómico. Organizaciones tecnológicas como IBM han desarrollado soluciones de análisis responsable de datos que incluyen monitoreo de sesgos y gobernanza algorítmica. 
+        .bg-contenido-a10.rounded-4.p-3.py-1.py-md-2.mb-0
+          p En este contexto, organismos internacionales como la UNESCO y la Organización para la Cooperación y el Desarrollo Económicos han establecido lineamientos orientados a promover una IA centrada en el ser humano, basada en la equidad, la aplicabilidad y la rendición de cuentas. Estos referentes sirven de base para estructurar buenas prácticas que minimicen riesgos legales y reputacionales en entornos empresariales. 
 
     .row.justify-content-center.align-items-center.mb-4.mb-lg-5.z-2
       .col-lg-7
@@ -163,21 +163,21 @@
     .row.justify-content-center.align-items-stretch.mb-4.mb-lg-5.z-2
       .col-sm-6.col-lg-3.mb-4.mb-lg-0
         .bg-terciario.rounded-4.p-4.py-3.h-100
-          p.mb-0.text-center Atención rápida sin sacrificar calidad humana.  
+          p.mb-0.text-center Atención rápida sin sacrificar calidad humana  
       .col-sm-6.col-lg-3.mb-4.mb-lg-0
         .bg-terciario.rounded-4.p-4.py-3.h-100
-          p.mb-0.text-center Protección de información y cumplimiento normativo. 
+          p.mb-0.text-center Protección de información y cumplimiento normativo 
       .col-sm-6.col-lg-3.mb-4.mb-sm-0
         .bg-terciario.rounded-4.p-4.py-3.h-100
-          p.mb-0.text-center Reducción de errores y decisiones injustas. 
+          p.mb-0.text-center Reducción de errores y decisiones injustas
       .col-sm-6.col-lg-3
         .bg-terciario.rounded-4.p-4.py-3.h-100
-          p.mb-0.text-center Mejora continua basada en métricas verificables. 
+          p.mb-0.text-center Mejora continua basada en métricas verificables
 
     .titulo-sexto.color-acento-contenido.mb-4.z-2
       h5 Figura 3.
       span Integración práctica: flujos y ética 
-    img.mb-4.z-2(data-aos="fade-up", src="@/assets/curso/tema2/10.png", alt="La figura representa un flujo práctico de atención al cliente que integra el uso de inteligencia artificial con principios éticos. Muestra cómo la tecnología participa durante la interacción para responder, analizar y gestionar solicitudes, manteniendo la posibilidad de intervención humana cuando sea necesaria. Además, destaca la importancia de informar al cliente, proteger sus datos y conservar registros del proceso, promoviendo una atención responsable, transparente, segura y trazable. ")
+    img.mb-4.z-2(data-aos="fade-up", src="@/assets/curso/tema2/10.svg", alt="La figura representa un flujo práctico de atención al cliente que integra el uso de inteligencia artificial con principios éticos. Muestra cómo la tecnología participa durante la interacción para responder, analizar y gestionar solicitudes, manteniendo la posibilidad de intervención humana cuando sea necesaria. Además, destaca la importancia de informar al cliente, proteger sus datos y conservar registros del proceso, promoviendo una atención responsable, transparente, segura y trazable. ")
 
 </template>
 

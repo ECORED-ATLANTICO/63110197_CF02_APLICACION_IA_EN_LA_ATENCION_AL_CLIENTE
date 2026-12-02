@@ -61,8 +61,8 @@
     .titulo-sexto.color-acento-contenido.z-2
       h5 Figura 1.
       span Dimensiones de la IA
-    img.mb-5.d-sm-none.z-2(data-aos="fade-up", src="@/assets/curso/tema1/6-mob.png", alt="La figura presenta las principales dimensiones en las que la inteligencia artificial puede generar impacto en la atención al cliente. Muestra cómo su aplicación contribuye a optimizar procesos y recursos, adaptar respuestas y soluciones a las necesidades de cada usuario y fortalecer la calidad de las interacciones. En conjunto, evidencia el aporte de la IA para mejorar la eficiencia del servicio, ofrecer experiencias más personalizadas y favorecer la satisfacción y fidelización del cliente. ")
-    img.mb-5.d-none.d-sm-block.z-2(data-aos="fade-up", src="@/assets/curso/tema1/6.png", alt="La figura presenta las principales dimensiones en las que la inteligencia artificial puede generar impacto en la atención al cliente. Muestra cómo su aplicación contribuye a optimizar procesos y recursos, adaptar respuestas y soluciones a las necesidades de cada usuario y fortalecer la calidad de las interacciones. En conjunto, evidencia el aporte de la IA para mejorar la eficiencia del servicio, ofrecer experiencias más personalizadas y favorecer la satisfacción y fidelización del cliente. ")
+    img.mb-5.d-sm-none.z-2(data-aos="fade-up", src="@/assets/curso/tema1/6-mob.svg", alt="La figura presenta las principales dimensiones en las que la inteligencia artificial puede generar impacto en la atención al cliente. Muestra cómo su aplicación contribuye a optimizar procesos y recursos, adaptar respuestas y soluciones a las necesidades de cada usuario y fortalecer la calidad de las interacciones. En conjunto, evidencia el aporte de la IA para mejorar la eficiencia del servicio, ofrecer experiencias más personalizadas y favorecer la satisfacción y fidelización del cliente. ")
+    img.mb-5.d-none.d-sm-block.z-2(data-aos="fade-up", src="@/assets/curso/tema1/6.svg", alt="La figura presenta las principales dimensiones en las que la inteligencia artificial puede generar impacto en la atención al cliente. Muestra cómo su aplicación contribuye a optimizar procesos y recursos, adaptar respuestas y soluciones a las necesidades de cada usuario y fortalecer la calidad de las interacciones. En conjunto, evidencia el aporte de la IA para mejorar la eficiencia del servicio, ofrecer experiencias más personalizadas y favorecer la satisfacción y fidelización del cliente. ")
 
     .fullwidth-bg.fullwidth-bg--1
     .titulo-con-imagen.mb-5.z-2(data-aos="fade-right")
@@ -218,16 +218,16 @@
     .row.justify-content-center.align-items-center.mb-4.mb-lg-5
       .col-sm-6.col-lg-3
         .bg-secundario-s5.rounded-4.p-4.py-3.mb-4.mb-lg-0
-          p.mb-0.text-center Frustración. 
+          p.mb-0.text-center Frustración
       .col-sm-6.col-lg-3
         .bg-secundario-s5.rounded-4.p-4.py-3.mb-4.mb-lg-0
-          p.mb-0.text-center Satisfacción. 
+          p.mb-0.text-center Satisfacción 
       .col-sm-6.col-lg-3
         .bg-secundario-s5.rounded-4.p-4.py-3.mb-4.mb-sm-0
-          p.mb-0.text-center Confusión. 
+          p.mb-0.text-center Confusión
       .col-sm-6.col-lg-3
         .bg-secundario-s5.rounded-4.p-4.py-3
-          p.mb-0.text-center Ansiedad. 
+          p.mb-0.text-center Ansiedad
 
     p.mb-4 Empresas tecnológicas como IBM han desarrollado soluciones de análisis de sentimiento que permiten priorizar casos críticos y mejorar la empatía digital. 
 
@@ -237,16 +237,16 @@
     .row.justify-content-center.align-items-stretch.mb-4
       .col-sm-6.col-lg-3.mb-4.mb-lg-0
         .bg-terciario.rounded-4.p-4.py-3.h-100
-          p.mb-0.text-center Activar protocolos de intervención humana. 
+          p.mb-0.text-center Activar protocolos de intervención humana
       .col-sm-6.col-lg-3.mb-4.mb-lg-0
         .bg-terciario.rounded-4.p-4.py-3.h-100
-          p.mb-0.text-center Ajustar lenguaje y tono comunicacional. 
+          p.mb-0.text-center Ajustar lenguaje y tono comunicacional
       .col-sm-6.col-lg-3.mb-4.mb-sm-0
         .bg-terciario.rounded-4.p-4.py-3.h-100
-          p.mb-0.text-center Reducir abandono de servicio. 
+          p.mb-0.text-center Reducir abandono de servicio
       .col-sm-6.col-lg-3
         .bg-terciario.rounded-4.p-4.py-3.h-100
-          p.mb-0.text-center Incrementar confianza y percepción de acompañamiento. 
+          p.mb-0.text-center Incrementar confianza y percepción de acompañamiento
 
     .fullwidth-bg.fullwidth-bg--2
     .titulo-con-imagen.mb-5.z-2(data-aos="fade-right")
@@ -264,7 +264,7 @@
               figure
                 img.imgw-60.mb-4.mb-sm-0(src="@/assets/curso/tema1/21.svg", alt="" data-aos="zoom-in-down")
             .col-sm-9
-              p.mb-0 Captura de datos de interacción. 
+              p.mb-0 Captura de datos de interacción 
       .col-sm-9.col-lg-6.col-xl-4.mb-3
         .bg-adicional.rounded-4.p-4.py-3.h-100
           .row.justify-content-center.align-items-center
@@ -272,7 +272,7 @@
               figure
                 img.imgw-60.mb-4.mb-sm-0(src="@/assets/curso/tema1/22.svg", alt="" data-aos="zoom-in-down")
             .col-sm-9
-              p.mb-0 Análisis de preferencias y emociones. 
+              p.mb-0 Análisis de preferencias y emociones 
       .col-sm-9.col-lg-6.col-xl-4.mb-3
         .bg-adicional.rounded-4.p-4.py-3.h-100
           .row.justify-content-center.align-items-center
@@ -280,7 +280,7 @@
               figure
                 img.imgw-60.mb-4.mb-sm-0(src="@/assets/curso/tema1/23.svg", alt="" data-aos="zoom-in-down")
             .col-sm-9
-              p.mb-0 Generación de respuesta personalizada. 
+              p.mb-0 Generación de respuesta personalizada 
       .col-sm-9.col-lg-6.col-xl-4.mb-3
         .bg-adicional.rounded-4.p-4.py-3.h-100
           .row.justify-content-center.align-items-center
@@ -288,7 +288,7 @@
               figure
                 img.imgw-60.mb-4.mb-sm-0(src="@/assets/curso/tema1/24.svg", alt="" data-aos="zoom-in-down")
             .col-sm-9
-              p.mb-0 Escalamiento con contexto completo si es necesario.    
+              p.mb-0 Escalamiento con contexto completo si es necesario    
       .col-sm-9.col-lg-6.col-xl-4.mb-3
         .bg-adicional.rounded-4.p-4.py-3.h-100
           .row.justify-content-center.align-items-center
@@ -296,7 +296,7 @@
               figure
                 img.imgw-60.mb-4.mb-sm-0(src="@/assets/curso/tema1/25.svg", alt="" data-aos="zoom-in-down")
             .col-sm-9
-              p.mb-0 Medición mediante indicadores como NPS y tasa de retención. 
+              p.mb-0 Medición mediante indicadores como NPS y tasa de retención 
 
     p.mb-4.mb-lg-5.z-2 Este modelo permite pasar de una atención reactiva a una gestión predictiva del cliente, fortaleciendo relaciones de largo plazo y optimizando recursos organizacionales. 
 

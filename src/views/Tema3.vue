@@ -42,23 +42,23 @@
                 th(colspan="3") Ventaja en atención al cliente 
             tbody
               tr(style="background-color: #E8EFFE")
-                td(colspan="2") #[strong IA predictiva]
+                td(colspan="2") IA predictiva
                 td(colspan="3") Anticipa necesidades del cliente usando datos históricos 
                 td(colspan="3") Reduce tiempos de respuesta y aumenta la satisfacción 
               tr(style="background-color: #FFFFFF")
-                td(colspan="2") #[strong #[em Chatbots] avanzados]
+                td(colspan="2") #[em Chatbots] avanzados
                 td(colspan="3") Responde consultas complejas y filtra información 
                 td(colspan="3") Permite atención 24/7 y libera al personal humano 
               tr(style="background-color: #E8EFFE")
-                td(colspan="2") #[strong Análisis de emociones]
+                td(colspan="2") Análisis de emociones
                 td(colspan="3") Detecta estado emocional y tono de interacción 
                 td(colspan="3") Mejora la empatía y personalización en la atención 
               tr(style="background-color: #FFFFFF")
-                td(colspan="2") #[strong Recomendaciones inteligentes]
+                td(colspan="2") Recomendaciones inteligentes
                 td(colspan="3") Sugiere productos o servicios según comportamiento 
                 td(colspan="3") Incrementa la fidelización y las ventas 
               tr(style="background-color: #E8EFFE")
-                td(colspan="2") #[strong Automatización de procesos]
+                td(colspan="2") Automatización de procesos
                 td(colspan="3") Optimiza tareas repetitivas y registros 
                 td(colspan="3") Mejora eficiencia operativa y consistencia de servicio 
 

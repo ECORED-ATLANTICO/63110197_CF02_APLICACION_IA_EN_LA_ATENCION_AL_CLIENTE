@@ -40,23 +40,26 @@
                 th(colspan="2") Beneficio
             tbody
               tr(style="background-color: #E8EFFE")
-                td #[strong Implementación gradual]
+                td Implementación gradual
                 td(colspan="2") Introducir IA por etapas, comenzando con pruebas piloto 
                 td(colspan="2") Reduce riesgos y permite ajustes progresivos 
               tr
-                td #[strong Personalización del sistema]
+                td Personalización del sistema
                 td(colspan="2") Ajustar #[em chatbots] y analítica según el perfil del cliente 
                 td(colspan="2") Mejora la experiencia y fidelización 
+              
               tr(style="background-color: #E8EFFE")
-                td #[strong Capacitación continua]
+                td Capacitación continua
                 td(colspan="2") Formar al personal en el uso y supervisión de herramientas IA 
                 td(colspan="2") Garantiza interacción efectiva y ética con clientes 
+             
               tr
-                td #[strong Monitoreo y retroalimentación]
+                td Monitoreo y retroalimentación
                 td(colspan="2") Revisar resultados y ajustar procesos según métricas 
                 td(colspan="2") Optimiza rendimiento y satisfacción del cliente 
+              
               tr(style="background-color: #E8EFFE")
-                td #[strong Integración con sistemas existentes]
+                td Integración con sistemas existentes
                 td(colspan="2") Conectar IA con CRM y otros sistemas internos 
                 td(colspan="2") Mejora eficiencia operativa y consistencia de datos
 
@@ -88,7 +91,7 @@
     .titulo-sexto.color-acento-contenido.mb-4.z-2
       h5 Figura 4.
       span Capacitación y gestión del cambio en IA
-    img.mb-4.z-2(data-aos="fade-up", src="@/assets/curso/tema4/5.png", alt="La figura presenta los principales elementos que deben considerarse para facilitar la capacitación y la gestión del cambio durante la incorporación de inteligencia artificial en los procesos de atención al cliente. Integra aspectos relacionados con la planificación, formación del personal, uso responsable de la información, participación humana, seguimiento del desempeño y fortalecimiento de habilidades. Además, destaca la importancia de comunicar los cambios y acompañar a los colaboradores para favorecer una adopción adecuada de las nuevas tecnologías.")
+    img.mb-4.z-2(data-aos="fade-up", src="@/assets/curso/tema4/5.svg", alt="La figura presenta los principales elementos que deben considerarse para facilitar la capacitación y la gestión del cambio durante la incorporación de inteligencia artificial en los procesos de atención al cliente. Integra aspectos relacionados con la planificación, formación del personal, uso responsable de la información, participación humana, seguimiento del desempeño y fortalecimiento de habilidades. Además, destaca la importancia de comunicar los cambios y acompañar a los colaboradores para favorecer una adopción adecuada de las nuevas tecnologías.")
 
     .row.justify-content-center.align-items-center.mb-4.z-2
       .col-sm-8.col-lg-4
@@ -165,23 +168,23 @@
                 th(colspan="2") Acción de optimización 
             tbody
               tr(style="background-color: #E8EFFE")
-                td #[strong Tiempo de respuesta]
+                td Tiempo de respuesta
                 td(colspan="2") Reducir al mínimo la espera del cliente 
                 td(colspan="2") Ajuste de respuestas automáticas y priorización de consultas 
               tr(style="background-color: #FFFFFF")
-                td #[strong Satisfacción del cliente ]
+                td Satisfacción del cliente 
                 td(colspan="2") Alcanzar altos niveles de fidelización 
                 td(colspan="2") Personalización de interacciones y seguimiento postventa 
               tr(style="background-color: #E8EFFE")
-                td #[strong Resoluciones por IA]
+                td Resoluciones por IA
                 td(colspan="2") Maximizar interacciones resueltas sin intervención humana 
                 td(colspan="2") Capacitación y ajuste de #[em chatbots] 
               tr(style="background-color: #FFFFFF")
-                td #[strong Escalamiento a humanos]
+                td Escalamiento a humanos
                 td(colspan="2") Garantizar atención eficiente en casos complejos 
                 td(colspan="2") Mejora de protocolos y entrenamiento del personal 
               tr(style="background-color: #E8EFFE")
-                td #[strong Procesos internos]
+                td Procesos internos
                 td(colspan="2") Optimizar operaciones y registro de datos 
                 td(colspan="2") Integración con CRM y análisis de desempeño 
 

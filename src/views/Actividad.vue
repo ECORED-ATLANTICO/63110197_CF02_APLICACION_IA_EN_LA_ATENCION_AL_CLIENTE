@@ -70,22 +70,22 @@ export default {
           opciones: [
             {
               id: 'a',
-              texto: 'CRM.',
+              texto: 'CRM',
               esCorrecta: false,
             },
             {
               id: 'b',
-              texto: 'ERP.',
+              texto: 'ERP',
               esCorrecta: false,
             },
             {
               id: 'c',
-              texto: '<em>Chatbot</em>.',
+              texto: '<em>Chatbot</em>',
               esCorrecta: true,
             },
             {
               id: 'd',
-              texto: 'Hoja de cálculo.',
+              texto: 'Hoja de cálculo',
               esCorrecta: false,
             },
           ],
@@ -136,22 +136,22 @@ export default {
           opciones: [
             {
               id: 'a',
-              texto: 'Análisis de sentimientos.',
+              texto: 'Análisis de sentimientos',
               esCorrecta: true,
             },
             {
               id: 'b',
-              texto: '<em>Marketing</em> tradicional.',
+              texto: '<em>Marketing</em> tradicional',
               esCorrecta: false,
             },
             {
               id: 'c',
-              texto: 'Inventario ABC.',
+              texto: 'Inventario ABC',
               esCorrecta: false,
             },
             {
               id: 'd',
-              texto: '<em>Benchmarking</em>.',
+              texto: '<em>Benchmarking</em>',
               esCorrecta: false,
             },
           ],
@@ -236,23 +236,23 @@ export default {
           opciones: [
             {
               id: 'a',
-              texto: 'Mayor precisión en todas las respuestas.',
+              texto: 'Mayor precisión en todas las respuestas',
               esCorrecta: false,
             },
             {
               id: 'b',
-              texto: 'Decisiones injustas o discriminatorias.',
+              texto: 'Decisiones injustas o discriminatorias',
               esCorrecta: true,
             },
             {
               id: 'c',
-              texto: 'Incremento automático de las ventas.',
+              texto: 'Incremento automático de las ventas',
               esCorrecta: false,
             },
             {
               id: 'd',
               texto:
-                'Reducción de la satisfacción del cliente únicamente por el tiempo de respuesta.',
+                'Reducción de la satisfacción del cliente únicamente por el tiempo de respuesta',
               esCorrecta: false,
             },
           ],
